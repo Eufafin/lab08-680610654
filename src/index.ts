@@ -9,7 +9,7 @@ import notFoundMiddleware from "./middlewares/notFoundMiddleware.js";
 import studentRouter_v2 from "./routes/studentsRoutes_v2.js";
 import studentRouter_v3 from "./routes/studentsRoutes_v3.js";
 import courseRouter_v2 from "./routes/coursesRouters_v2.js";
-import enrollment_v1 from "./routes/enrollments_v1.js";
+// import enrollment_v1 from "./routes/enrollments_v1.js";
 import enrollment_v2 from "./routes/enrollments_v2.js";
 import enrollment_v3 from "./routes/enrollments_v3.js";
 
@@ -48,9 +48,9 @@ app.get("/api/me", (req: Request, res: Response) => {
 app.use("/api/v2/students", studentRouter_v2);
 app.use("/api/v3/students", studentRouter_v3);
 app.use("/api/v2/courses", courseRouter_v2);
-app.use("/api/v1/enrollments", enrollment_v1);
+// app.use("/api/v1/enrollments", enrollment_v1);
 app.use("/api/v2/enrollments", enrollment_v2);
-app.use("/api/v3/enrollments", enrollment_v3);
+app.use("/api/v1/enrollments", enrollment_v3);
 // endpoint check middleware
 app.use(notFoundMiddleware);
 
