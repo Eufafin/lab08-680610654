@@ -1,4 +1,14 @@
-# Lecture 18 - RESTful API (Part 3)
+# Lab 08 - Student API (API #2)
+
+### ป้อนข้อมูลนักศึกษา
+
+รหัส นศ.: 680610654
+
+ชื่อ-สกุล : กิตติพัฒน์ นามจักร์
+
+Vercel URL : https://lab08-680610654.vercel.app/
+
+---
 
 ### Content
 
